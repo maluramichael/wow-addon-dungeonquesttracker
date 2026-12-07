@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-addon-dungeonquesttracker)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-addon-dungeonquesttracker)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=wow-addon-dungeonquesttracker)
 [![CurseForge](https://malura.de/badge/curseforge/dungeonquesttracker.svg)](https://www.curseforge.com/wow/addons/dungeonquesttracker)
 <!-- links:end -->
 
@@ -42,3 +43,5 @@ Hellfire Ramparts, Blood Furnace, Shattered Halls, Slave Pens, Underbog, Steamva
 1. Download from CurseForge or clone this repository
 2. Place the `DungeonQuestTracker` folder in your `Interface/AddOns` directory
 3. Restart WoW or `/reload`
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=wow-addon-dungeonquesttracker).
